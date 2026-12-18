@@ -1,0 +1,256 @@
+{
+  "num_games": 10,
+  "avg_game_plies": 150.7,
+  "standings": {
+    "TalBot": {
+      "wins": 2,
+      "draws": 2,
+      "losses": 6,
+      "wins_white": 1,
+      "wins_black": 1
+    },
+    "PetrosianBot": {
+      "wins": 6,
+      "draws": 2,
+      "losses": 2,
+      "wins_white": 4,
+      "wins_black": 2
+    }
+  },
+  "terminations": {
+    "adjudication_material": 7,
+    "adjudication_draw_max_plies": 2,
+    "checkmate": 1
+  },
+  "play_styles": {
+    "TalBot": {
+      "total_moves": 753,
+      "capture_rate_pct": 10.36,
+      "check_rate_pct": 3.32,
+      "promotions": 3,
+      "castling_rate_pct": 0.0,
+      "avg_castling_move": 0.0,
+      "avg_nodes_per_move": 393.1,
+      "top_openings": [
+        [
+          "e3 Nc3",
+          1
+        ],
+        [
+          "d5 Nd7",
+          1
+        ],
+        [
+          "c3 g4",
+          1
+        ]
+      ],
+      "avg_feature_profile": {
+        "material_adv": 0.7914,
+        "mobility_adv": 0.0701,
+        "center_adv": 0.0902,
+        "king_shield_adv": -0.0154,
+        "king_attack_adv": 0.0024,
+        "pawn_weakness_adv": 0.1163,
+        "passed_pawn_adv": 0.037
+      }
+    },
+    "PetrosianBot": {
+      "total_moves": 754,
+      "capture_rate_pct": 11.27,
+      "check_rate_pct": 3.45,
+      "promotions": 3,
+      "castling_rate_pct": 10.0,
+      "avg_castling_move": 15.0,
+      "avg_nodes_per_move": 403.5,
+      "top_openings": [
+        [
+          "Nc6 g5",
+          1
+        ],
+        [
+          "a4 c3",
+          1
+        ],
+        [
+          "c6 g5",
+          1
+        ]
+      ],
+      "avg_feature_profile": {
+        "material_adv": -0.5139,
+        "mobility_adv": -0.0406,
+        "center_adv": -0.0562,
+        "king_shield_adv": 0.009,
+        "king_attack_adv": 0.0084,
+        "pawn_weakness_adv": -0.106,
+        "passed_pawn_adv": -0.0123
+      }
+    }
+  },
+  "win_mechanisms": {
+    "Tactical Blunder / Material Advantage": 8
+  },
+  "decisive_games": [
+    {
+      "game_id": 1,
+      "winner": "PetrosianBot",
+      "winner_color": "black",
+      "loser": "TalBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 114,
+      "turning_point_move": "57. Qh3 (PetrosianBot)",
+      "turning_point_swing": 15.81,
+      "decisive_advantage_ply": 150,
+      "winner_feature_advantages_at_decisive": {
+        "material": 7.3,
+        "mobility": 0.68,
+        "center_control": 0.6,
+        "king_attack": 0.45,
+        "passed_pawns": -0.0
+      }
+    },
+    {
+      "game_id": 2,
+      "winner": "PetrosianBot",
+      "winner_color": "white",
+      "loser": "TalBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 133,
+      "turning_point_move": "67. e7+ (PetrosianBot)",
+      "turning_point_swing": 1000.98,
+      "decisive_advantage_ply": 147,
+      "winner_feature_advantages_at_decisive": {
+        "material": 2.4,
+        "mobility": 0.24,
+        "center_control": 0.55,
+        "king_attack": -0.3,
+        "passed_pawns": 0.8
+      }
+    },
+    {
+      "game_id": 3,
+      "winner": "PetrosianBot",
+      "winner_color": "black",
+      "loser": "TalBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 140,
+      "turning_point_move": "70. f6 (PetrosianBot)",
+      "turning_point_swing": 12.19,
+      "decisive_advantage_ply": 146,
+      "winner_feature_advantages_at_decisive": {
+        "material": 6.7,
+        "mobility": 0.12,
+        "center_control": 0.5,
+        "king_attack": -0.15,
+        "passed_pawns": 0.44
+      }
+    },
+    {
+      "game_id": 4,
+      "winner": "PetrosianBot",
+      "winner_color": "white",
+      "loser": "TalBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 77,
+      "turning_point_move": "39. Kc2 (PetrosianBot)",
+      "turning_point_swing": 1005.2,
+      "decisive_advantage_ply": 143,
+      "winner_feature_advantages_at_decisive": {
+        "material": 12.6,
+        "mobility": 1.0,
+        "center_control": 0.65,
+        "king_attack": 0.6,
+        "passed_pawns": 0.56
+      }
+    },
+    {
+      "game_id": 6,
+      "winner": "PetrosianBot",
+      "winner_color": "white",
+      "loser": "TalBot",
+      "termination": "checkmate",
+      "total_plies": 67,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 67,
+      "turning_point_move": "34. Qd6# (PetrosianBot)",
+      "turning_point_swing": 1010.09,
+      "decisive_advantage_ply": 67,
+      "winner_feature_advantages_at_decisive": {
+        "material": -7.1,
+        "mobility": 0.6,
+        "center_control": 1.1,
+        "king_attack": 0.0,
+        "passed_pawns": -1.24
+      }
+    },
+    {
+      "game_id": 8,
+      "winner": "TalBot",
+      "winner_color": "black",
+      "loser": "PetrosianBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 142,
+      "turning_point_move": "71. a5 (TalBot)",
+      "turning_point_swing": 998.9,
+      "decisive_advantage_ply": 140,
+      "winner_feature_advantages_at_decisive": {
+        "material": 10.8,
+        "mobility": 0.76,
+        "center_control": 0.9,
+        "king_attack": 0.3,
+        "passed_pawns": 0.32
+      }
+    },
+    {
+      "game_id": 9,
+      "winner": "TalBot",
+      "winner_color": "white",
+      "loser": "PetrosianBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 103,
+      "turning_point_move": "52. Na2 (TalBot)",
+      "turning_point_swing": 1004.84,
+      "decisive_advantage_ply": 160,
+      "winner_feature_advantages_at_decisive": {
+        "material": 4.0,
+        "mobility": -0.08,
+        "center_control": 0.15,
+        "king_attack": -0.15,
+        "passed_pawns": 1.8
+      }
+    },
+    {
+      "game_id": 10,
+      "winner": "PetrosianBot",
+      "winner_color": "white",
+      "loser": "TalBot",
+      "termination": "adjudication_material",
+      "total_plies": 160,
+      "mechanism": "Tactical Blunder / Material Advantage",
+      "turning_point_ply": 145,
+      "turning_point_move": "73. Kxg1 (PetrosianBot)",
+      "turning_point_swing": 11.51,
+      "decisive_advantage_ply": 157,
+      "winner_feature_advantages_at_decisive": {
+        "material": 5.2,
+        "mobility": -0.16,
+        "center_control": 0.8,
+        "king_attack": 0.0,
+        "passed_pawns": 1.24
+      }
+    }
+  ]
+}
